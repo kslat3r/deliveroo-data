@@ -1,1 +1,1 @@
-window.TOTAL_PRICE = "21190.80"
+window.TOTAL_PRICE = "21153.98"
